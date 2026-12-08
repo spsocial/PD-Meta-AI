@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.17",
-  "releaseDate": "2026-11-19",
-  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.17/PD-Meta-AI-v1.0.17.zip",
-  "changelog": "✍️ ใช้พรอมต์ของฉันล้วน (เท่า PD App) — ติ๊กแล้วพิมพ์พรอมต์เอง บอทส่งให้ Meta AI ตามที่พิมพ์ทุกตัวอักษร (เติมแค่บรรทัดขนาดคลิปถ้ายังไม่ระบุ) · ไม่ตอบแทน/ไม่สั่งซ้ำ ถ้า Meta ถามกลับให้ตอบเองในหน้าต่าง Meta AI · คิวว่าง = ทำ 1 งานตามพรอมต์ · ตั้งจำนวนฉากให้ตรงกับพรอมต์ · 🛍️ คิวสินค้าสูงสุด 100 → 300 ชิ้น",
+  "latest": "1.0.19",
+  "releaseDate": "2026-12-08",
+  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.19/PD-Meta-AI-v1.0.19.zip",
+  "changelog": "🔗 แก้ดาวน์โหลดคลิปรวมไม่ได้ (Meta เปลี่ยนรูปแบบลิงก์ไฟล์เมื่อ 8 ธ.ค.)",
   "versions": [
+    {
+      "version": "1.0.19",
+      "date": "2026-12-08",
+      "changelog": "🔗 แก้ดาวน์โหลดคลิปรวมไม่ได้ (Meta เปลี่ยนรูปแบบลิงก์ไฟล์เมื่อ 8 ธ.ค.)",
+      "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.19/PD-Meta-AI-v1.0.19.zip"
+    },
     {
       "version": "1.0.17",
       "date": "2026-11-19",
