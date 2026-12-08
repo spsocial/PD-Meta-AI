@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.19",
+  "latest": "1.0.20",
   "releaseDate": "2026-12-08",
-  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.19/PD-Meta-AI-v1.0.19.zip",
-  "changelog": "🔗 แก้ดาวน์โหลดคลิปรวมไม่ได้ (Meta เปลี่ยนรูปแบบลิงก์ไฟล์เมื่อ 8 ธ.ค.)",
+  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.20/PD-Meta-AI-v1.0.20.zip",
+  "changelog": "📁 พรีเซ็ตการตั้งค่า — บันทึกค่าทั้งหน้าไว้เรียกใช้ซ้ำ (เหมือน PD App)",
   "versions": [
+    {
+      "version": "1.0.20",
+      "date": "2026-12-08",
+      "changelog": "📁 พรีเซ็ตการตั้งค่า — บันทึกค่าทั้งหน้าไว้เรียกใช้ซ้ำ (เหมือน PD App)",
+      "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.20/PD-Meta-AI-v1.0.20.zip"
+    },
     {
       "version": "1.0.19",
       "date": "2026-12-08",
