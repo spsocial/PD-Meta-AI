@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.20",
-  "releaseDate": "2026-12-08",
-  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.20/PD-Meta-AI-v1.0.20.zip",
-  "changelog": "📁 พรีเซ็ตการตั้งค่า — บันทึกค่าทั้งหน้าไว้เรียกใช้ซ้ำ (เหมือน PD App)",
+  "latest": "1.0.21",
+  "releaseDate": "2026-12-10",
+  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.21/PD-Meta-AI-v1.0.21.zip",
+  "changelog": "🩹 แนบรูปสินค้าได้อีกครั้ง — Meta เปลี่ยนปุ่มแนบรูปเป็น \"+\" ทำให้บางเครื่องแนบรูปไม่ได้ (หาปุ่มแนบไม่เจอ) · ตอนนี้ใส่รูปผ่านช่องเลือกไฟล์ตรง + รองรับหน้าต่าง Add media and files (เหมือน PD App v2.1.107)",
   "versions": [
+    {
+      "version": "1.0.21",
+      "date": "2026-12-10",
+      "changelog": "🩹 แนบรูปสินค้าได้อีกครั้ง — Meta เปลี่ยนปุ่มแนบรูปเป็น \"+\" ทำให้บางเครื่องแนบรูปไม่ได้ (หาปุ่มแนบไม่เจอ) · ตอนนี้ใส่รูปผ่านช่องเลือกไฟล์ตรง + รองรับหน้าต่าง Add media and files (เหมือน PD App v2.1.107)",
+      "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.21/PD-Meta-AI-v1.0.21.zip"
+    },
     {
       "version": "1.0.20",
       "date": "2026-12-08",
