@@ -1,9 +1,14 @@
 {
-  "latest": "1.0.22",
-  "releaseDate": "2026-12-16",
-  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.22/PD-Meta-AI-v1.0.22.zip",
-  "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
+  "latest": "1.0.23",
+  "releaseDate": "2026-12-17",
+  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.23/PD-Meta-AI-v1.0.23.zip",
+  "changelog": "🩹 แก้ค้างหลังส่งบรีฟ (รอ 9 นาทีแล้วเฟล): ระบบกันส่งซ้ำไปเจอข้อความบรีฟในชื่อแชตเก่าที่แถบประวัติ → เช็คเฉพาะในแชตปัจจุบัน",
   "versions": [
+    {
+      "version": "1.0.23",
+      "date": "2026-12-17",
+      "changelog": "🩹 แก้ค้างหลังส่งบรีฟ (รอ 9 นาทีแล้วเฟล): ระบบกันส่งซ้ำไปเจอข้อความบรีฟในชื่อแชตเก่าที่แถบประวัติ → เช็คเฉพาะในแชตปัจจุบัน"
+    },
     {
       "version": "1.0.22",
       "date": "2026-12-16",
