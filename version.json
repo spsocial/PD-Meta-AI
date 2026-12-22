@@ -1,9 +1,15 @@
 {
-  "latest": "1.0.29",
-  "releaseDate": "2026-12-21",
-  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.29/PD-Meta-AI-v1.0.29.zip",
-  "changelog": "⛔ ปุ่มหยุดกดได้ 2 จังหวะ: กดครั้งแรก = หยุดหลังงานนี้ · กดอีกครั้ง = หยุดทันที ไม่ต้องรอคลิปที่ Meta ทำอยู่ (เดิมต้องรอได้ถึง 10 นาที)",
+  "latest": "1.0.30",
+  "releaseDate": "2026-12-22",
+  "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.30/PD-Meta-AI-v1.0.30.zip",
+  "changelog": "🖼️ แก้โหมด \"สร้างภาพก่อน\" — Meta สร้างภาพเสร็จแล้วแต่บอทมองไม่เห็น (หน้า Meta เปลี่ยนวิธีแสดงภาพ) รอ 7 นาทีแล้วทำคลิปแบบเดิม · ตอนนี้เห็นภาพทันทีแล้วใช้ภาพนั้นทำคลิปต่อ",
   "versions": [
+    {
+      "version": "1.0.30",
+      "date": "2026-12-22",
+      "changelog": "🖼️ แก้โหมด \"สร้างภาพก่อน\" — Meta สร้างภาพเสร็จแล้วแต่บอทมองไม่เห็น (หน้า Meta เปลี่ยนวิธีแสดงภาพ) รอ 7 นาทีแล้วทำคลิปแบบเดิม · ตอนนี้เห็นภาพทันทีแล้วใช้ภาพนั้นทำคลิปต่อ",
+      "downloadUrl": "https://github.com/spsocial/PD-Meta-AI/releases/download/v1.0.30/PD-Meta-AI-v1.0.30.zip"
+    },
     {
       "version": "1.0.29",
       "date": "2026-12-21",
